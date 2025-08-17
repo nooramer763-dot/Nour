@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نورالدين عامر | بورتفوليو</title>
+  <meta name="description" content="بورتفوليو أعمال نورالدين عامر: فلوجات، كوميديا، وتقييمات مطاعم الإسكندرية.">
+  <meta property="og:title" content="بورتفوليو نورالدين عامر">
+  <meta property="og:description" content="أعمالي في الفلوج والكوميديا وتقييمات المطاعم.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home">نورالدين عامر</a>
+    <nav>
+      <a href="#work">الأعمال</a>
+      <a href="#about">عنّي</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <button id="themeToggle" aria-label="تغيير الوضع">🌓</button>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="hero-text">
+      <h1>أنا نورالدين—بعمل <span class="highlight">فلوجات</span>، <span class="highlight">كوميديا</span>، و<span class="highlight">تقييمات مطاعم</span> من الإسكندرية 🍤</h1>
+      <p>محتوى احترافي يجمع بين المتعة والإبداع — من قلب إسكندرية إلى العالم 🌍.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">شوّف الشغل</a>
+        <a class="btn outline" href="https://wa.me/201222880838" target="_blank" rel="noopener">واتساب للتعاون</a>
+      </div>
+      <div class="socials">
+        <a href="https://www.tiktok.com/@777_nour_777?_t=ZS-8ywPN4evO4t&_r=1" target="_blank" rel="noopener" aria-label="تيك توك">تيك توك</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="assets/portrait.jpg" alt="نورالدين عامر" loading="lazy">
+    </div>
+  </main>
+
+  <section id="work" class="section">
+    <div class="section-head">
+      <h2>أحدث الأعمال</h2>
+      <p>اختيارات من الفلوجات والتقييمات والاسكتشات.</p>
+    </div>
+
+    <div id="filters" class="filters">
+      <button class="chip active" data-filter="all">الكل</button>
+      <button class="chip" data-filter="vlog">فلوج</button>
+      <button class="chip" data-filter="review">تقييم مطاعم</button>
+      <button class="chip" data-filter="comedy">كوميديا</button>
+      <button class="chip" data-filter="photo">صور</button>
+    </div>
+
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="section-head">
+      <h2>عنّي</h2>
+    </div>
+    <p>
+      صانع محتوى من الإسكندرية. بحب أكتشف مطاعم جديدة، أصور فلوجات أسبوعية، 
+      وأقدّم كوميديا خفيفة الدم مع صحابي. هدفي أخلّي كل فيديو فيه قصة، ضحك، 
+      وتفاصيل من قلب إسكندرية.
+    </p>
+    <ul class="badges">
+      <li>+270K متابع</li>
+      <li>فلوجات أسبوعية</li>
+      <li>تصوير بالموبايل بإخراج سينمائي</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="section-head">
+      <h2>تواصل</h2>
+      <p>حابب نتعاون؟ ابعتلي رسالة أو كلّمني مباشر على واتساب.</p>
+    </div>
+    <form action="https://formspree.io/f/your-id" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="اسمك" required>
+      <input type="email" name="email" placeholder="بريدك الإلكتروني" required>
+      <textarea name="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+      <button type="submit" class="btn primary">إرسال</button>
+    </form>
+    <div class="contact-alt">
+      <a class="btn outline" href="mailto:you@example.com">you@example.com</a>
+      <a class="btn outline" href="https://wa.me/201222880838" target="_blank" rel="noopener">واتساب</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> جميع الحقوق محفوظة — نورالدين عامر</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script async src="https://www.tiktok.com/embed.js"></script>
+</body>
+</html>
